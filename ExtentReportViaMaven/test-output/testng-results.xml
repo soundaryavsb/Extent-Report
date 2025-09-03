@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-28T21:26:41 IST" name="Default suite" finished-at="2025-08-28T21:26:45 IST" duration-ms="3979">
+    <groups>
+    </groups>
+    <test started-at="2025-08-28T21:26:41 IST" name="Default test" finished-at="2025-08-28T21:26:45 IST" duration-ms="3979">
+      <class name="learnExtentReport.InterviewPracticeextent">
+        <test-method is-config="true" signature="startbroswer()[pri:0, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:40 IST" name="startbroswer" finished-at="2025-08-28T21:26:41 IST" duration-ms="1351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startbroswer -->
+        <test-method signature="GoogleTitle()[pri:1, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:41 IST" name="GoogleTitle" finished-at="2025-08-28T21:26:42 IST" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GoogleTitle -->
+        <test-method signature="YahooTitle()[pri:2, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:42 IST" name="YahooTitle" finished-at="2025-08-28T21:26:45 IST" duration-ms="3062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- YahooTitle -->
+        <test-method is-config="true" signature="exitbrowser()[pri:0, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:45 IST" name="exitbrowser" finished-at="2025-08-28T21:26:45 IST" duration-ms="531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exitbrowser -->
+      </class> <!-- learnExtentReport.InterviewPracticeextent -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

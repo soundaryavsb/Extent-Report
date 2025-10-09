@@ -16,6 +16,7 @@ import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.io.FileHandler;
 import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeSuite;
@@ -144,8 +145,10 @@ public class ExtentReportExample {
 		extentReportsObj=new ExtentReports();
 		SparkReporterObj=new ExtentSparkReporter("extentReportFile.html");
 		extentReportsObj.attachReporter(SparkReporterObj);
-		System.setProperty("webdriver.chrome.driver", "C:\\chrome Driver\\chromedriver-win32\\chromedriver.exe");
-		driver=new ChromeDriver();	
+		System.setProperty("webdriver.chrome.driver", "C:\\WebDriver\\chrome Driver\\chromedriver-win32\\chromedriver.exe");
+		ChromeOptions options=new ChromeOptions();
+		options.addArguments("--headless");
+		driver=new ChromeDriver(options);	
 	}	
 	
 	@AfterSuite

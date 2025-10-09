@@ -1,29 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-28T21:26:41 IST" name="Default suite" finished-at="2025-08-28T21:26:45 IST" duration-ms="3979">
+  <suite started-at="2025-10-02T16:50:00 IST" name="Default suite" finished-at="2025-10-02T16:50:05 IST" duration-ms="4434">
     <groups>
     </groups>
-    <test started-at="2025-08-28T21:26:41 IST" name="Default test" finished-at="2025-08-28T21:26:45 IST" duration-ms="3979">
-      <class name="learnExtentReport.InterviewPracticeextent">
-        <test-method is-config="true" signature="startbroswer()[pri:0, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:40 IST" name="startbroswer" finished-at="2025-08-28T21:26:41 IST" duration-ms="1351" status="PASS">
+    <test started-at="2025-10-02T16:50:00 IST" name="Default test" finished-at="2025-10-02T16:50:05 IST" duration-ms="4434">
+      <class name="learnExtentReport.ExtentReportExample">
+        <test-method is-config="true" signature="LaunchBrowser()[pri:0, instance:learnExtentReport.ExtentReportExample@ae13544]" started-at="2025-10-02T16:49:58 IST" name="LaunchBrowser" finished-at="2025-10-02T16:50:00 IST" duration-ms="1674" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- startbroswer -->
-        <test-method signature="GoogleTitle()[pri:1, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:41 IST" name="GoogleTitle" finished-at="2025-08-28T21:26:42 IST" duration-ms="886" status="PASS">
+        </test-method> <!-- LaunchBrowser -->
+        <test-method signature="GoogleTitle()[pri:1, instance:learnExtentReport.ExtentReportExample@ae13544]" started-at="2025-10-02T16:50:00 IST" name="GoogleTitle" finished-at="2025-10-02T16:50:02 IST" duration-ms="2031" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- GoogleTitle -->
-        <test-method signature="YahooTitle()[pri:2, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:42 IST" name="YahooTitle" finished-at="2025-08-28T21:26:45 IST" duration-ms="3062" status="PASS">
+        <test-method signature="BingTitle()[pri:2, instance:learnExtentReport.ExtentReportExample@ae13544]" started-at="2025-10-02T16:50:02 IST" name="BingTitle" finished-at="2025-10-02T16:50:03 IST" duration-ms="781" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BingTitle -->
+        <test-method signature="YahooTitle()[pri:3, instance:learnExtentReport.ExtentReportExample@ae13544]" started-at="2025-10-02T16:50:03 IST" name="YahooTitle" finished-at="2025-10-02T16:50:05 IST" duration-ms="1570" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- YahooTitle -->
-        <test-method is-config="true" signature="exitbrowser()[pri:0, instance:learnExtentReport.InterviewPracticeextent@6f4a47c7]" started-at="2025-08-28T21:26:45 IST" name="exitbrowser" finished-at="2025-08-28T21:26:45 IST" duration-ms="531" status="PASS">
+        <test-method is-config="true" signature="CloseBrowser()[pri:0, instance:learnExtentReport.ExtentReportExample@ae13544]" started-at="2025-10-02T16:50:05 IST" name="CloseBrowser" finished-at="2025-10-02T16:50:05 IST" duration-ms="416" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- exitbrowser -->
-      </class> <!-- learnExtentReport.InterviewPracticeextent -->
+        </test-method> <!-- CloseBrowser -->
+      </class> <!-- learnExtentReport.ExtentReportExample -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

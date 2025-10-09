@@ -3,14 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="learnExtentReport.InterviewPracticeextent">
+      <class name="learnExtentReport.ExtentReportExample">
         <methods>
-          <include name="startbroswer"/>
+          <include name="CloseBrowser"/>
+          <include name="BingTitle"/>
+          <include name="LaunchBrowser"/>
           <include name="GoogleTitle"/>
           <include name="YahooTitle"/>
-          <include name="exitbrowser"/>
         </methods>
-      </class> <!-- learnExtentReport.InterviewPracticeextent -->
+      </class> <!-- learnExtentReport.ExtentReportExample -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
